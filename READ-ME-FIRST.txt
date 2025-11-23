@@ -1,0 +1,103 @@
+╔════════════════════════════════════════════════════════════════════╗
+║         SERVICES SECTION - COPY & PASTE INSTRUCTIONS              ║
+╚════════════════════════════════════════════════════════════════════╝
+
+✅ I've created a WordPress Block Pattern for you!
+
+📁 LOCATION: COPY-PASTE-PATTERN.txt
+   (In the same folder as this file)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 QUICK START GUIDE:
+
+STEP 1: Open the file "COPY-PASTE-PATTERN.txt"
+        Find the code between the === lines
+
+STEP 2: Copy ALL the code (it starts with <!-- wp:group)
+
+STEP 3: Go to your WordPress site:
+        - Open any page in the editor
+        - Click the "+" icon to add a block
+        - Type "html" and select "Custom HTML" block
+        - Paste the code
+        - Click outside the block to see it render
+
+STEP 4: Replace the placeholder images:
+        - Upload your 4 images to WordPress Media Library
+        - Copy each image URL
+        - Paste them into the img src="" attributes
+        
+STEP 5: Update button links:
+        - Change href="#download" to your actual URL
+        - Change href="#consultation" to your actual URL
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📋 WHAT YOU GET:
+
+✓ Exact Figma design implementation
+✓ Fully responsive (desktop, tablet, mobile)
+✓ No custom CSS files needed
+✓ Works on ANY WordPress site
+✓ Uses standard WordPress blocks
+✓ Proper typography (Outfit & Open Sans fonts)
+✓ Correct colors (#DB0404 red, #3F3D56 text)
+✓ Professional button styling
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 PRO TIP:
+
+If you want the pattern to appear in your WordPress Pattern Library:
+1. Activate the "Vance Cooper" theme
+2. Go to: Pages → Add New
+3. Click the "+" icon
+4. Click "Patterns" tab
+5. Look for "Vance Cooper" category
+6. Click "Services Section" to insert
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🖼️  YOUR IMAGES:
+
+The downloaded images from Figma are located at:
+/wp-content/themes/vancecooper/assets/images/
+
+- image1.jpg
+- image2.jpg  
+- image3.jpg
+- image4.jpg
+
+You can upload these to your remote WordPress Media Library,
+then use their URLs in the pattern code.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📱 RESPONSIVE BEHAVIOR:
+
+Desktop (1400px+):   Side-by-side layout with 2x2 image grid
+Tablet (768-1400px): Stacked layout, text above images
+Mobile (< 768px):    Single column, images in grid
+Small Mobile:        Single column, stacked images
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ TROUBLESHOOTING:
+
+Problem: Fonts don't look right
+Solution: Add this to Appearance → Customize → Additional CSS:
+          @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800;900&family=Open+Sans:wght@400;600&display=swap');
+
+Problem: Images don't show
+Solution: Replace the placeholder URLs with your actual image URLs
+
+Problem: Layout looks broken
+Solution: Make sure you copied the ENTIRE code block, including
+          the opening and closing <!-- wp:group --> tags
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✨ That's it! You now have a professional Services section 
+   that matches your Figma design perfectly!
+

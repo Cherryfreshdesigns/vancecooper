@@ -1,0 +1,985 @@
+/*
+Theme Name: Vance Cooper
+Theme URI: https://vancecooper.com
+Description: Custom child theme for Dr. Vance Cooper based on Twenty Twenty-Five
+Author: Vance Cooper
+Author URI: https://vancecooper.com
+Te/* Navigation Links - Active/Focus State */
+.main-navigation a:active,
+.main-navigation a:focus,
+.main-navigation .wp-block-navigation-item.current-menu-item a {
+    color: #DB0404 !important;
+    font-weight: 700 !important;
+    border-bottom: 2px solid #DB0404 !important;
+}
+
+/* CTA Button */tyfive
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: vancecooper
+Tags: one-column, custom-colors, custom-menu, custom-logo, featured-images, full-site-editing
+*/
+
+/* ======================================
+   Custom Styles for Dr. Vance Cooper
+   ====================================== */
+
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;800;900&family=Open+Sans:wght@400;600&display=swap');
+
+/* CSS Variables for Design Tokens */
+:root {
+    --color-bred: #DB0404;
+    --color-gunpowder: #3F3D56;
+    --color-white: #FFFFFF;
+    --font-montserrat: 'Montserrat', sans-serif;
+    --font-outfit: 'Outfit', sans-serif;
+    --font-open-sans: 'Open Sans', sans-serif;
+}
+
+/* Hide page title on homepage and all pages */
+.entry-header,
+.wp-block-post-title,
+.page .wp-block-post-title,
+.home .entry-header,
+.page-template-default .entry-header {
+    display: none !important;
+}
+
+/* ======================================
+   Responsive Header Logo
+   ====================================== */
+/* Mobile: Small logo */
+.header-logo img {
+    width: 80px !important;
+    height: auto !important;
+}
+
+/* Tablet: Medium logo */
+@media (min-width: 768px) {
+    .header-logo img {
+        width: 100px !important;
+    }
+}
+
+/* Desktop: Large logo */
+@media (min-width: 1024px) {
+    .header-logo img {
+        width: 120px !important;
+    }
+}
+
+/* Large Desktop: Extra large logo */
+@media (min-width: 1440px) {
+    .header-logo img {
+        width: 140px !important;
+    }
+}
+
+/* ======================================
+   Navigation Menu Hover & Active States
+   ====================================== */
+/* Desktop Navigation Links - Hover State */
+.wp-block-navigation:not(.has-background) .wp-block-navigation-item a:hover,
+.wp-block-navigation:not(.has-background) .wp-block-navigation-item a:focus {
+    color: var(--wp--preset--color--bred-red, #DB0404) !important;
+    text-decoration: underline !important;
+    text-underline-offset: 4px;
+}
+
+/* Desktop Navigation Links - Active State */
+.wp-block-navigation:not(.has-background) .wp-block-navigation-item a:active,
+.wp-block-navigation:not(.has-background) .wp-block-navigation-item.current-menu-item a {
+    color: var(--wp--preset--color--bred-red, #DB0404) !important;
+    font-weight: 700 !important;
+}
+
+/* Desktop Navigation - Smooth transition */
+.wp-block-navigation:not(.has-background) .wp-block-navigation-item a {
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+/* ======================================
+   Footer Spacing Fixes
+   ====================================== */
+/* Remove extra spacing before footer */
+main.wp-block-group {
+    margin-bottom: 0 !important;
+}
+
+.wp-block-post-content {
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+/* Remove spacing from last section before footer */
+#contact {
+    margin-bottom: 0 !important;
+    padding-bottom: 80px !important;
+}
+
+/* Ensure no spacing between contact section and footer */
+.wp-site-blocks > *:last-child {
+    margin-bottom: 0 !important;
+}
+
+/* Remove default WordPress block spacing */
+.wp-block-group:last-child {
+    margin-bottom: 0 !important;
+}
+
+/* Target the contact group specifically */
+.wp-block-group.alignfull[id="contact"] {
+    margin-bottom: 0 !important;
+}
+
+/* Remove footer top margin */
+.site-footer,
+.wp-block-template-part {
+    margin-top: 0 !important;
+}
+
+/* ======================================
+   HEADER STYLES - Fixed Position Header
+   ====================================== */
+
+/* Fixed header - stays at top always */
+.wp-block-template-part > .site-header,
+.site-header,
+.wp-block-group.site-header,
+header.wp-block-template-part .site-header {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 9999 !important;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5) !important;
+    background-color: #000 !important;
+    width: 100% !important;
+}
+
+/* Add padding to body to prevent content from going under fixed header */
+body {
+    padding-top: 70px; /* Tighter spacing - matches actual header height */
+    overflow-x: hidden;
+}
+
+/* Remove any margin/padding that might interfere */
+header.wp-block-template-part {
+    position: relative !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Ensure wp-site-blocks container doesn't interfere */
+.wp-site-blocks {
+    overflow: visible !important;
+}
+
+/* Header Container - Responsive padding and height optimization */
+.header-container {
+    min-height: 60px; /* Reduced for sleeker look */
+    align-items: center;
+}
+.header-container {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    max-width: 100% !important;
+}
+
+/* Logo */
+.header-logo img {
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.header-logo a:hover img {
+    transform: scale(1.05);
+}
+
+/* Desktop Navigation */
+.main-navigation {
+    display: flex;
+    gap: 35px;
+}
+
+.main-navigation .wp-block-navigation__container {
+    gap: 35px !important;
+}
+
+/* Desktop - Force horizontal menu above 1024px */
+@media screen and (min-width: 1024px) {
+    .main-navigation .wp-block-navigation__responsive-container {
+        display: block !important;
+    }
+    
+    .main-navigation .wp-block-navigation__responsive-container-open,
+    .main-navigation button[aria-label="Open menu"] {
+        display: none !important;
+    }
+    
+    .main-navigation .wp-block-navigation__responsive-container-content {
+        display: block !important;
+    }
+    
+    .main-navigation .wp-block-navigation__container {
+        display: flex !important;
+        flex-direction: row !important;
+        gap: 2.2rem !important;
+    }
+}
+
+/* Tablet/Mobile - Force overlay menu below 1024px */
+@media screen and (max-width: 1023px) {
+    .main-navigation .wp-block-navigation__responsive-container:not(.is-menu-open) .wp-block-navigation__responsive-container-content {
+        display: none !important;
+    }
+    
+    .main-navigation .wp-block-navigation__responsive-container-open,
+    .main-navigation button[aria-label="Open menu"] {
+        display: flex !important;
+    }
+}
+
+/* Navigation Links - Default State */
+.main-navigation a,
+.main-navigation .wp-block-navigation-item__content {
+    color: white !important;
+    text-decoration: none !important;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600 !important;
+    font-size: 15px !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.5px !important;
+    transition: color 0.3s ease, border-bottom 0.3s ease !important;
+    display: inline-block !important;
+}
+
+/* Desktop - Border extends to header bottom */
+@media screen and (min-width: 1024px) {
+    .main-navigation a,
+    .main-navigation .wp-block-navigation-item__content {
+        padding-bottom: 18px !important; /* Extends to bottom of header */
+        border-bottom: 2px solid transparent !important;
+    }
+}
+
+/* Navigation Links - Hover State */
+.main-navigation a:hover,
+.main-navigation .wp-block-navigation-item__content:hover,
+.main-navigation .wp-block-navigation-item:hover a,
+.main-navigation .wp-block-navigation-item:hover .wp-block-navigation-item__content {
+    color: #DB0404 !important;
+    text-decoration: none !important;
+    border-bottom: 2px solid #DB0404 !important;
+}
+
+/* Navigation Links - Active/Focus/Current State */
+.main-navigation a:active,
+.main-navigation a:focus,
+.main-navigation a[aria-current="page"],
+.main-navigation .wp-block-navigation-item.current-menu-item a,
+.main-navigation .wp-block-navigation-item.current_page_item a,
+.main-navigation .wp-block-navigation__container .is-active a {
+    color: #DB0404 !important;
+    font-weight: 700 !important;
+    text-decoration: none !important;
+    border-bottom: 2px solid #DB0404 !important;
+}
+
+/* Active state for focused navigation links via keyboard */
+.main-navigation a:focus-visible {
+    outline: 2px solid #DB0404;
+    outline-offset: 4px;
+}
+
+/* ======================================
+   Mobile Navigation Styles
+   ====================================== */
+/* Hide mobile CTA button in desktop horizontal navigation */
+.main-navigation:not(.has-modal-open) .mobile-cta-in-nav {
+    display: none !important;
+}
+
+/* WordPress Navigation Block - Hamburger Toggle Button Styling */
+.main-navigation button[aria-label="Open menu"] {
+    background: transparent;
+    border: none;
+    color: var(--wp--preset--color--white);
+    padding: 0.5rem;
+    cursor: pointer;
+}
+
+.main-navigation button[aria-label="Open menu"] svg {
+    fill: currentColor;
+    width: 28px;
+    height: 28px;
+}
+
+/* Mobile Overlay Menu Styling */
+.main-navigation .wp-block-navigation__responsive-container.is-menu-open {
+    background-color: rgba(0, 0, 0, 0.98);
+    padding: 80px 40px;
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.main-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-container-content {
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    max-width: 400px;
+    width: 100%;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.main-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container {
+    display: flex !important;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    width: 100%;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.main-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item {
+    display: block !important;
+    width: 100%;
+    margin: 0;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.main-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item a {
+    display: block !important;
+    font-size: 1.5rem;
+    padding: 0.75rem 0;
+    width: 100%;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--wp--preset--color--white);
+    text-decoration: none;
+    visibility: visible !important;
+    opacity: 1 !important;
+}
+
+.main-navigation .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation-item a:hover {
+    color: var(--wp--preset--color--bred-red, #DB0404);
+}
+
+/* Show CTA button in mobile overlay */
+.main-navigation .wp-block-navigation__responsive-container.is-menu-open .mobile-cta-in-nav {
+    display: block !important;
+    margin-top: 2rem;
+    width: 100%;
+}
+
+.main-navigation .wp-block-navigation__responsive-container.is-menu-open .mobile-cta-in-nav .wp-block-button {
+    width: 100%;
+}
+
+.main-navigation .wp-block-navigation__responsive-container.is-menu-open .mobile-cta-in-nav .wp-block-button__link {
+    width: 100%;
+    text-align: center;
+    display: block;
+}
+
+/* Close Button Styling */
+.main-navigation button[aria-label="Close menu"] {
+    position: fixed;
+    top: 1.25rem;
+    right: 1.25rem;
+    z-index: 100000;
+    background: transparent;
+    border: none;
+    color: var(--wp--preset--color--white);
+    padding: 0.5rem;
+}
+
+.main-navigation button[aria-label="Close menu"] svg {
+    fill: currentColor;
+    width: 32px;
+    height: 32px;
+}
+
+/* Header CTA Button */
+.header-cta .wp-block-button__link {
+    font-family: 'Montserrat', sans-serif !important;
+    font-size: 14px !important; /* Slightly smaller for better balance */
+    padding: 10px 35px !important; /* More compact padding */
+    transition: all 0.3s ease;
+}
+
+.header-cta .wp-block-button__link:hover {
+    background-color: #FF0000 !important;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(219, 4, 4, 0.4);
+}
+
+/* Responsive Breakpoints */
+
+/* Large Desktop - Optimal spacing */
+@media screen and (min-width: 1440px) {
+    .header-container {
+        padding-inline: 3.75rem;
+    }
+}
+
+/* Standard Desktop - Navigation remains horizontal */
+@media screen and (min-width: 1024px) {
+    .header-container {
+        padding-inline: clamp(2rem, 5vw, 3.5rem);
+    }
+    
+    .main-navigation .wp-block-navigation__container {
+        gap: clamp(1.5rem, 2.5vw, 2.2rem);
+    }
+}
+
+/* Tablet and Mobile - Hamburger menu active */
+@media screen and (max-width: 1023px) {
+    .header-container {
+        padding-block: 0.75rem;
+        padding-inline: 1.875rem;
+    }
+    
+    /* Hide desktop CTA button on smaller screens */
+    .header-cta {
+        display: none;
+    }
+    
+    body {
+        padding-block-start: 60px; /* Match header height */
+    }
+}
+
+/* Mobile - Most compact layout */
+@media screen and (max-width: 767px) {
+    .header-container {
+        padding-block: 0.625rem;
+        padding-inline: 1.25rem;
+    }
+    
+    body {
+        padding-block-start: 55px; /* Tighter on mobile */
+    }
+}
+
+/* Extra small mobile */
+@media screen and (max-width: 480px) {
+    .header-container {
+        padding-inline: 1.25rem;
+    }
+    
+    body {
+        padding-block-start: 50px; /* Even tighter on small phones */
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Services Section Styles */
+.services-section {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 63px;
+    width: 100%;
+}
+
+.services-inner {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 100px 129px 100px 269px;
+    width: 100%;
+    max-width: 1594px;
+    overflow: hidden;
+}
+
+.services-content-wrapper {
+    display: flex;
+    gap: 89px;
+    width: 100%;
+    max-width: 1207px;
+}
+
+/* Text Container */
+.services-text-container {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 701.5px;
+}
+
+.services-title {
+    text-transform: capitalize;
+    font-family: var(--font-outfit);
+    font-weight: 800;
+    font-size: 40px;
+    line-height: 1.2;
+    color: var(--color-bred);
+    letter-spacing: -0.4px;
+    margin: 0;
+}
+
+.services-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.services-subtitle {
+    font-family: var(--font-outfit);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--color-gunpowder);
+    letter-spacing: -0.1px;
+    margin: 0;
+}
+
+.services-description {
+    font-family: var(--font-open-sans);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--color-gunpowder);
+    letter-spacing: -0.1px;
+    margin: 0;
+    max-width: 670px;
+}
+
+.services-topics-title {
+    font-family: var(--font-outfit);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--color-gunpowder);
+    letter-spacing: -0.1px;
+    margin: 0;
+}
+
+.services-topics-list {
+    font-family: var(--font-outfit);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 1.6;
+    color: var(--color-gunpowder);
+    letter-spacing: -0.1px;
+    margin: 0;
+}
+
+.services-topics-list p {
+    margin: 0;
+}
+
+/* Buttons */
+.services-buttons {
+    display: flex;
+    gap: 32px;
+    align-items: flex-start;
+}
+
+.services-primary-button {
+    background-color: var(--color-bred);
+    border: none;
+    border-radius: 30px;
+    padding: 24px 48px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.services-primary-button span {
+    font-family: var(--font-outfit);
+    font-weight: 900;
+    font-size: 16px;
+    line-height: 20px;
+    color: var(--color-white);
+    text-transform: uppercase;
+}
+
+.services-secondary-button {
+    border: 1px solid black;
+    border-radius: 30px;
+    padding: 24px 48px;
+    background-color: transparent;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.services-secondary-button span {
+    font-family: var(--font-outfit);
+    font-weight: 900;
+    font-size: 16px;
+    line-height: 18px;
+    color: black;
+    text-transform: uppercase;
+}
+
+.services-primary-button:hover {
+    background-color: #c00303;
+}
+
+.services-secondary-button:hover {
+    background-color: #f0f0f0;
+}
+
+/* Photo Grid */
+.services-photo-grid {
+    position: relative;
+    width: 620px;
+    height: 623px;
+    flex-shrink: 0;
+}
+
+.services-photo-grid img {
+    position: absolute;
+    width: 285.492px;
+    height: 282.013px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.services-photo-grid img:nth-child(1) {
+    top: 0;
+    left: 0;
+}
+
+.services-photo-grid img:nth-child(2) {
+    top: 0;
+    left: 335px;
+}
+
+.services-photo-grid img:nth-child(3) {
+    top: 341px;
+    left: 0;
+}
+
+.services-photo-grid img:nth-child(4) {
+    top: 338px;
+    left: 335px;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1400px) {
+    .services-inner {
+        padding: 80px 60px;
+    }
+    
+    .services-content-wrapper {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .services-photo-grid {
+        width: 100%;
+        max-width: 620px;
+        margin: 0 auto;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .services-section {
+        padding: 30px 20px;
+    }
+    
+    .services-inner {
+        padding: 40px 20px;
+    }
+    
+    .services-title {
+        font-size: 32px;
+    }
+    
+    .services-subtitle,
+    .services-description,
+    .services-topics-title,
+    .services-topics-list {
+        font-size: 18px;
+    }
+    
+    .services-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .services-primary-button,
+    .services-secondary-button {
+        width: 100%;
+        text-align: center;
+        padding: 20px 30px;
+    }
+    
+    .services-photo-grid {
+        width: 100%;
+        height: auto;
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .services-photo-grid img {
+        position: static;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .services-photo-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ======================================
+   Contact Form 7 Styling - Contact Section
+   ====================================== */
+
+#contact .wpcf7 {
+    color: white;
+}
+
+#contact .wpcf7 form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#contact .wpcf7 label {
+    display: block;
+    margin-bottom: 8px;
+    color: white;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+#contact .wpcf7 input[type="text"],
+#contact .wpcf7 input[type="email"],
+#contact .wpcf7 input[type="tel"],
+#contact .wpcf7 select,
+#contact .wpcf7 textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+    font-family: inherit;
+    background: white;
+    color: #3f3d56;
+}
+
+#contact .wpcf7 select {
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath fill='%233f3d56' d='M6 8L0 0h12z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 12px center;
+    padding-right: 40px;
+}
+
+#contact .wpcf7 textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contact .wpcf7 input[type="submit"] {
+    background: #DB0404;
+    color: white;
+    padding: 16px 48px;
+    border: none;
+    border-radius: 30px;
+    font-weight: 900;
+    font-size: 16px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    font-family: 'Montserrat', sans-serif;
+    align-self: flex-start;
+}
+
+#contact .wpcf7 input[type="submit"]:hover {
+    background: #B00303;
+}
+
+/* Remove default CF7 margins */
+#contact .wpcf7 p {
+    margin: 0;
+}
+
+/* Validation error messages */
+#contact .wpcf7-not-valid-tip {
+    color: #ff6b6b;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Success/Error messages */
+#contact .wpcf7-response-output {
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 20px;
+}
+
+#contact .wpcf7-mail-sent-ok {
+    background: #4CBB17;
+    color: white;
+}
+
+#contact .wpcf7-validation-errors,
+#contact .wpcf7-mail-sent-ng {
+    background: #ff6b6b;
+    color: white;
+}
+
+/* Loading spinner */
+#contact .wpcf7 .ajax-loader {
+    margin-left: 15px;
+}
+
+/* Focus states for accessibility */
+#contact .wpcf7 input[type="text"]:focus,
+#contact .wpcf7 input[type="email"]:focus,
+#contact .wpcf7 input[type="tel"]:focus,
+#contact .wpcf7 select:focus,
+#contact .wpcf7 textarea:focus {
+    outline: 2px solid #4CBB17;
+    outline-offset: 2px;
+}
+
+/* ======================================
+   Responsive Fixes for Hero and About Sections
+   ====================================== */
+
+/* Hero Section - Reduce padding on tablet and mobile */
+.hero-columns,
+.wp-block-cover .wp-block-columns,
+.wp-block-cover__inner-container > .wp-block-columns {
+    padding-left: 55px !important;
+    padding-right: 55px !important;
+}
+
+@media screen and (max-width: 1024px) {
+    .hero-columns,
+    .wp-block-cover .wp-block-columns,
+    .wp-block-cover__inner-container > .wp-block-columns {
+        padding-left: 40px !important;
+        padding-right: 40px !important;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .hero-columns,
+    .wp-block-cover .wp-block-columns,
+    .wp-block-cover__inner-container > .wp-block-columns {
+        padding-left: 30px !important;
+        padding-right: 30px !important;
+    }
+    
+    .wp-block-cover .wp-block-columns .wp-block-column {
+        flex-basis: 100% !important;
+        width: 100% !important;
+    }
+    
+    .wp-block-cover .wp-block-image img {
+        width: 100% !important;
+        height: auto !important;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .hero-columns,
+    .wp-block-cover .wp-block-columns,
+    .wp-block-cover__inner-container > .wp-block-columns {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+}
+
+/* About Section - Reduce padding on tablet and mobile */
+#about.wp-block-group,
+.about-section.wp-block-group,
+.wp-block-group.about-section {
+    padding-top: 100px !important;
+    padding-bottom: 100px !important;
+    padding-left: 55px !important;
+    padding-right: 55px !important;
+}
+
+@media screen and (max-width: 1440px) {
+    #about.wp-block-group,
+    .about-section.wp-block-group,
+    .wp-block-group.about-section {
+        padding-left: 80px !important;
+        padding-right: 80px !important;
+    }
+}
+
+@media screen and (max-width: 1024px) {
+    #about.wp-block-group,
+    .about-section.wp-block-group,
+    .wp-block-group.about-section {
+        padding-top: 80px !important;
+        padding-bottom: 80px !important;
+        padding-left: 60px !important;
+        padding-right: 60px !important;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    #about.wp-block-group,
+    .about-section.wp-block-group,
+    .wp-block-group.about-section {
+        padding-top: 60px !important;
+        padding-bottom: 60px !important;
+        padding-left: 30px !important;
+        padding-right: 30px !important;
+    }
+    
+    #about .wp-block-column,
+    .about-section .wp-block-column {
+        flex-basis: 100% !important;
+        width: 100% !important;
+    }
+    
+    #about .wp-block-image,
+    .about-section .wp-block-image,
+    #about .wp-block-image img,
+    .about-section .wp-block-image img {
+        width: 100% !important;
+        height: auto !important;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    #about.wp-block-group,
+    .about-section.wp-block-group,
+    .wp-block-group.about-section {
+        padding-top: 40px !important;
+        padding-bottom: 40px !important;
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+}

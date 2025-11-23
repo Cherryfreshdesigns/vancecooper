@@ -1,0 +1,314 @@
+<?php
+/**
+ * Template Name: Home Page
+ * Description: Single page landing with anchor navigation
+ *
+ * @package Vance_Cooper
+ */
+
+// Exit if accessed directly
+if ( ! defined( 'ABSPATH' ) ) {
+    exit;
+}
+
+$theme_uri = get_stylesheet_directory_uri();
+?>
+<!DOCTYPE html>
+<html <?php language_attributes(); ?>>
+<head>
+    <meta charset="<?php bloginfo( 'charset' ); ?>">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <?php wp_head(); ?>
+</head>
+<body <?php body_class(); ?>>
+<?php wp_body_open(); ?>
+
+<!-- Sticky Header -->
+<header id="site-header" class="site-header">
+    <div class="header-container">
+        <div class="header-logo">
+            <img src="<?php echo esc_url( $theme_uri . '/assets/images/Vance-Cooper-tight-logo.svg' ); ?>" alt="Dr. Vance Cooper" class="logo-image">
+        </div>
+        
+        <nav class="main-navigation">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#testimonials" class="nav-link">Testimonials</a>
+        </nav>
+        
+        <div class="header-cta">
+            <a href="#contact" class="btn-primary">BOOK VANCE</a>
+        </div>
+        
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </button>
+    </div>
+    
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay">
+        <nav class="mobile-navigation">
+            <a href="#home" class="mobile-nav-link">Home</a>
+            <a href="#about" class="mobile-nav-link">About</a>
+            <a href="#services" class="mobile-nav-link">Services</a>
+            <a href="#testimonials" class="mobile-nav-link">Testimonials</a>
+            <a href="#contact" class="mobile-nav-link btn-primary-mobile">BOOK VANCE</a>
+        </nav>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero-section">
+    <div class="hero-background">
+        <img src="<?php echo esc_url( $theme_uri . '/assets/images/hero-background.jpg' ); ?>" alt="Hero Background">
+        <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-container">
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Lead With Purpose. Impact With Authenticity.
+            </h1>
+            <p class="hero-description">
+                Dr. Vance Cooper helps emerging leaders unlock their full potential through 
+                transformative workshops, compelling keynotes, and purpose-driven leadership training.
+            </p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn-primary">Book Dr. Cooper</a>
+                <a href="#contact" class="btn-secondary">Schedule a Consultation</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="<?php echo esc_url( $theme_uri . '/assets/images/dr-cooper-hero.png' ); ?>" alt="Dr. Vance Cooper" class="hero-cutout">
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about-section">
+    <div class="about-container">
+        <div class="about-image">
+            <img src="<?php echo esc_url( $theme_uri . '/assets/images/dr-cooper-about.png' ); ?>" 
+                 alt="Dr. Vance Cooper" 
+                 class="profile-image">
+        </div>
+        <div class="about-content">
+            <h2 class="section-title">Meet Dr. Vance Cooper</h2>
+            <p class="about-subtitle">
+                Leadership Strategist | Mental Health Advocate | Purpose Coach
+            </p>
+            <div class="about-text">
+                <p>
+                    Dr. Vance Cooper is a nationally recognized expert in authentic, purpose-driven 
+                    leadership. With over a decade of experience in healthcare, behavioral health, and 
+                    professional development, he empowers individuals and organizations to lead with 
+                    clarity, character, and compassion.
+                </p>
+                <p>
+                    His background includes working across acute care, skilled nursing, and mental 
+                    health systems—giving him a deep, human-centered understanding of leadership and 
+                    transformation. He holds a Ph.D. in Corporate Leadership and serves on boards 
+                    focused on intergenerational wellness, education, and youth empowerment.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="services-section">
+    <div class="services-container">
+        <div class="services-text">
+            <h2 class="section-title red">Services</h2>
+            <h3 class="services-subtitle">Workshops, Keynotes & Trainings</h3>
+            <p class="services-description">
+                Dr. Cooper delivers high-impact, interactive sessions that inspire, equip, and transform. Whether you're planning a retreat, youth summit, or executive training, every session is rooted in action and authenticity.
+            </p>
+            <p class="services-featured-title">Featured Topics:</p>
+            <ul class="services-topics">
+                <li>The Truth About Change – Leading through uncertainty with resilience</li>
+                <li>Purpose Driven Leadership – Aligning trust, culture, and high performance</li>
+                <li>What is Your Leadership Self-Image? – How self-perception shapes leadership influence</li>
+                <li>Elevate Your Potential – Growing through self-assessment and feedback</li>
+                <li>Next Generation Leaders – Developing youth with purpose and vision</li>
+            </ul>
+            <div class="services-buttons">
+                <a href="<?php echo esc_url( home_url( '/wp-content/uploads/2025/11/Dr. Vance Cooper Media Kit.pdf' ) ); ?>" class="btn-primary" target="_blank" rel="noopener noreferrer">DOWNLOAD FULL DESCRIPTIONS</a>
+                <a href="#contact" class="btn-secondary-dark">SCHEDULE A CONSULTATION</a>
+            </div>
+        </div>
+        <div class="services-photos">
+            <img src="<?php echo esc_url( $theme_uri . '/assets/images/service-workshop.jpg' ); ?>" alt="Dr. Cooper presenting workshop" class="service-photo">
+            <img src="<?php echo esc_url( $theme_uri . '/assets/images/service-training.jpg' ); ?>" alt="Leadership training session" class="service-photo">
+            <img src="<?php echo esc_url( $theme_uri . '/assets/images/service-coaching.jpg' ); ?>" alt="Executive coaching session" class="service-photo">
+            <img src="<?php echo esc_url( $theme_uri . '/assets/images/service-speaking.jpg' ); ?>" alt="Dr. Cooper speaking" class="service-photo">
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials Section -->
+<section id="testimonials" class="testimonials-section">
+    <div class="testimonials-container">
+        <div class="testimonials-header">
+            <p class="testimonials-label">Testimonial</p>
+            <h2 class="section-title">Client Success Stories</h2>
+        </div>
+        <div class="testimonials-grid">
+            <!-- Testimonial 1 -->
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <?php for ($i = 0; $i < 5; $i++): ?>
+                    <img src="<?php echo esc_url( $theme_uri . '/assets/images/star.svg' ); ?>" alt="star" class="star-icon">
+                    <?php endfor; ?>
+                </div>
+                <p class="testimonial-text">
+                    Dr. Cooper connected with our youth authentically. They left inspired and 
+                    equipped with tools for resilience.
+                </p>
+                <div class="testimonial-author">
+                    <img src="<?php echo esc_url( $theme_uri . '/assets/images/client-madeline.png' ); ?>" alt="Madeline Henderson" class="author-avatar">
+                    <div class="author-info">
+                        <p class="author-name">Madeline Henderson</p>
+                        <p class="author-role">Youth Programs Director</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonial 2 -->
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <?php for ($i = 0; $i < 5; $i++): ?>
+                    <img src="<?php echo esc_url( $theme_uri . '/assets/images/star.svg' ); ?>" alt="star" class="star-icon">
+                    <?php endfor; ?>
+                </div>
+                <p class="testimonial-text">
+                    I landed a 22% raise and new career clarity. Dr. Cooper doesn't just coach—he empowers.
+                </p>
+                <div class="testimonial-author">
+                    <img src="<?php echo esc_url( $theme_uri . '/assets/images/client-adam.jpeg' ); ?>" alt="Adam DiMenna" class="author-avatar">
+                    <div class="author-info">
+                        <p class="author-name">Adam DiMenna</p>
+                        <p class="author-role">Corporate Attorney</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonial 3 -->
+            <div class="testimonial-card">
+                <div class="testimonial-rating">
+                    <?php for ($i = 0; $i < 5; $i++): ?>
+                    <img src="<?php echo esc_url( $theme_uri . '/assets/images/star.svg' ); ?>" alt="star" class="star-icon">
+                    <?php endfor; ?>
+                </div>
+                <p class="testimonial-text">
+                    He captivated my student-athletes. His message on character left a real impact.
+                </p>
+                <div class="testimonial-author">
+                    <img src="<?php echo esc_url( $theme_uri . '/assets/images/client-tom.webp' ); ?>" alt="Tom Chen" class="author-avatar">
+                    <div class="author-info">
+                        <p class="author-name">Tom Chen</p>
+                        <p class="author-role">Head Coach</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact-section">
+    <div class="contact-container">
+        <div class="contact-info">
+            <h2 class="contact-title">Let's Build Something Impactful Together</h2>
+            <p class="contact-description">
+                Dr. Cooper is now booking for 2025 events and engagements. Fill out the form 
+                to inquire about availability or request a discovery call.
+            </p>
+            <div class="contact-social">
+                <!-- Social icons will be styled -->
+                <a href="mailto:info@drvaneccooper.com" class="social-link" aria-label="Email">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" fill="white"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Facebook">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24V15.563H7.078V12.073H10.125V9.412C10.125 6.387 11.917 4.715 14.658 4.715C15.971 4.715 17.343 4.953 17.343 4.953V7.92H15.831C14.341 7.92 13.875 8.853 13.875 9.808V12.073H17.203L16.671 15.563H13.875V24C19.612 23.094 24 18.1 24 12.073Z" fill="white"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Twitter">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M23.953 4.57C23.125 4.937 22.245 5.18 21.323 5.292C22.265 4.713 22.992 3.816 23.335 2.747C22.455 3.286 21.484 3.676 20.459 3.893C19.618 2.997 18.427 2.429 17.097 2.429C14.545 2.429 12.476 4.498 12.476 7.05C12.476 7.412 12.517 7.766 12.596 8.106C8.726 7.903 5.295 6.061 2.995 3.258C2.598 3.926 2.371 4.713 2.371 5.551C2.371 7.135 3.179 8.539 4.415 9.357C3.662 9.331 2.956 9.127 2.342 8.791V8.847C2.342 11.092 3.934 12.964 6.046 13.389C5.663 13.493 5.257 13.549 4.838 13.549C4.547 13.549 4.263 13.519 3.987 13.466C4.564 15.302 6.272 16.643 8.304 16.679C6.725 17.929 4.719 18.679 2.531 18.679C2.156 18.679 1.789 18.656 1.422 18.614C3.475 19.945 5.93 20.715 8.574 20.715C17.085 20.715 21.711 13.621 21.711 7.583C21.711 7.382 21.708 7.182 21.699 6.983C22.595 6.318 23.339 5.496 23.953 4.57Z" fill="white"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="Instagram">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 2.163C15.204 2.163 15.584 2.175 16.85 2.233C20.102 2.381 21.621 3.924 21.769 7.152C21.827 8.417 21.838 8.797 21.838 12.001C21.838 15.206 21.826 15.585 21.769 16.85C21.62 20.075 20.105 21.621 16.85 21.769C15.584 21.827 15.206 21.839 12 21.839C8.796 21.839 8.416 21.827 7.151 21.769C3.891 21.62 2.38 20.07 2.232 16.849C2.174 15.584 2.162 15.205 2.162 12C2.162 8.796 2.175 8.417 2.232 7.151C2.381 3.924 3.896 2.38 7.151 2.232C8.417 2.175 8.796 2.163 12 2.163ZM12 0C8.741 0 8.333 0.014 7.053 0.072C2.695 0.272 0.273 2.69 0.073 7.052C0.014 8.333 0 8.741 0 12C0 15.259 0.014 15.668 0.072 16.948C0.272 21.306 2.69 23.728 7.052 23.928C8.333 23.986 8.741 24 12 24C15.259 24 15.668 23.986 16.948 23.928C21.302 23.728 23.73 21.31 23.927 16.948C23.986 15.668 24 15.259 24 12C24 8.741 23.986 8.333 23.928 7.053C23.732 2.699 21.311 0.273 16.949 0.073C15.668 0.014 15.259 0 12 0ZM12 5.838C8.597 5.838 5.838 8.597 5.838 12C5.838 15.403 8.597 18.163 12 18.163C15.403 18.163 18.162 15.404 18.162 12C18.162 8.597 15.403 5.838 12 5.838ZM12 16C9.791 16 8 14.21 8 12C8 9.791 9.791 8 12 8C14.209 8 16 9.791 16 12C16 14.21 14.209 16 12 16ZM18.406 4.155C17.61 4.155 16.965 4.8 16.965 5.595C16.965 6.39 17.61 7.035 18.406 7.035C19.201 7.035 19.845 6.39 19.845 5.595C19.845 4.8 19.201 4.155 18.406 4.155Z" fill="white"/>
+                    </svg>
+                </a>
+                <a href="#" class="social-link" aria-label="YouTube">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M23.498 6.186C23.217 5.139 22.413 4.315 21.39 4.028C19.505 3.5 12 3.5 12 3.5C12 3.5 4.495 3.5 2.61 4.028C1.587 4.315 0.783 5.139 0.502 6.186C0 8.106 0 12.05 0 12.05C0 12.05 0 15.994 0.502 17.914C0.783 18.961 1.587 19.785 2.61 20.072C4.495 20.6 12 20.6 12 20.6C12 20.6 19.505 20.6 21.39 20.072C22.413 19.785 23.217 18.961 23.498 17.914C24 15.994 24 12.05 24 12.05C24 12.05 24 8.106 23.498 6.186ZM9.545 15.568V8.532L15.818 12.05L9.545 15.568Z" fill="white"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+        
+        <div class="contact-form">
+            <!-- Custom Contact Form -->
+            <form id="contact-form" class="contact-form-custom" method="post" action="<?php echo esc_url( admin_url('admin-post.php') ); ?>">
+                <input type="hidden" name="action" value="submit_contact_form">
+                <?php wp_nonce_field( 'contact_form_nonce', 'contact_nonce' ); ?>
+                
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" id="phone" name="phone">
+                </div>
+                
+                <div class="form-group">
+                    <label for="interest">I am interested in</label>
+                    <select id="interest" name="interest">
+                        <option value="">Select project type</option>
+                        <option value="workshop">Workshop</option>
+                        <option value="keynote">Keynote Speech</option>
+                        <option value="training">Leadership Training</option>
+                        <option value="coaching">1-on-1 Coaching</option>
+                        <option value="consultation">Consultation</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                
+                <button type="submit" class="btn-submit">Send Message</button>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-divider"></div>
+        <p class="footer-copyright">© 2025 Dr. Vance Cooper. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<?php wp_footer(); ?>
+</body>
+</html>
